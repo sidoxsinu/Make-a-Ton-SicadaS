@@ -1,9 +1,8 @@
 name: Supabase Keep Alive
 
 on:
-  schedule:
-    # Run every 3 days at 00:00 UTC to prevent free-tier project pausing
-    - cron: "0 0 */3 * *"
+  # Scheduled keep-alive disabled because the Supabase project is no longer active.
+  # Re-enable schedule only after configuring NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY.
   workflow_dispatch:
 
 jobs:
